@@ -1,0 +1,24 @@
+
+# Build output
+/build/
+
+# Object files
+*.o
+*.obj
+
+# Kernel binaries
+*.elf
+*.bin
+*.iso
+
+# Debug files
+*.map
+*.sym
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
